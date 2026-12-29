@@ -2,6 +2,12 @@
 
 I'm a data scientist and AI/ML engineer. I work on agents, retrieval and forecasting, and I care most about what happens when the model is wrong.
 
+### For people who run companies
+
+**[Who Knew?](https://alaine-joseph.github.io/who-knew/)** Somebody usually knew. Sit in the top chair the night before the Challenger launch, then go down floor by floor and see where the engineers' warning died. It does the same for your own reports. ([code](https://github.com/alaine-joseph/who-knew))
+
+**[Everyone Is Waiting](https://alaine-joseph.github.io/everyone-is-waiting/)** Legal is waiting for Finance, Finance for Product, and Product for Legal. Three companies have stopped. Undo the knot with one or two decisions, then look for the one in yours. ([code](https://github.com/alaine-joseph/everyone-is-waiting))
+
 ### Steal something from me
 
 **[The SQL Heist](https://alaine-joseph.github.io/sql-airlock/)**: a secret code, six guards and a SQL prompt, all in your browser. Five guards can be beaten. The sixth is my own project, and I'd like to hear from you if you get past it.
@@ -18,7 +24,7 @@ Prefer detective work? **[Metric Detective](https://alaine-joseph.github.io/metr
 
 Results come from small or synthetic test sets that you can rerun. Each README also has a section on where the project fails.
 
-**Full documentation:** [sql-airlock](https://github.com/alaine-joseph/sql-airlock/blob/main/DOCUMENTATION.md), [metric-detective](https://github.com/alaine-joseph/metric-detective/blob/main/DOCUMENTATION.md), [show-your-receipts](https://github.com/alaine-joseph/show-your-receipts/blob/main/DOCUMENTATION.md)
+**Full documentation:** [sql-airlock](https://github.com/alaine-joseph/sql-airlock/blob/main/DOCUMENTATION.md), [metric-detective](https://github.com/alaine-joseph/metric-detective/blob/main/DOCUMENTATION.md), [show-your-receipts](https://github.com/alaine-joseph/show-your-receipts/blob/main/DOCUMENTATION.md), [who-knew](https://github.com/alaine-joseph/who-knew/blob/main/DOCUMENTATION.md), [everyone-is-waiting](https://github.com/alaine-joseph/everyone-is-waiting/blob/main/DOCUMENTATION.md)
 
 ### Background
 
