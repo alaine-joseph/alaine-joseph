@@ -1,0 +1,23 @@
+![An agent answers "who is Alaine Joseph?": I build AI agents that know when to say no.](trace.svg)
+
+I'm a data scientist and AI/ML engineer. I work on agents, retrieval and forecasting, and I care most about what happens when the model is wrong.
+
+### Pick a problem
+
+| You have this problem | I built this | Result |
+|---|---|---|
+| "Our chatbot writes SQL. Should we be scared?" | [**sql-airlock**](https://github.com/alaine-joseph/sql-airlock): checks generated SQL before it runs, and flags queries that are safe but wrong | 20 / 20 attacks sealed, 15 / 15 harmless queries allowed |
+| "Orders dropped and everyone has a theory." | [**metric-detective**](https://github.com/alaine-joseph/metric-detective): finds the segment behind a KPI move, with a game where you compete against it | 93% solved, against 75% for blaming the biggest drop |
+| "It cited a source. The source didn't say that." | [**show-your-receipts**](https://github.com/alaine-joseph/show-your-receipts): checks every claim against the line it cites, or declines to answer | 9 / 10 unanswerable questions declined |
+
+Results come from small or synthetic test sets that you can rerun. Each README also has a section on where the project fails.
+
+### Background
+
+- **Now:** AI/ML at Tiger Analytics, working on text-to-SQL, RAG and data-quality agents
+- **Before:** founding data scientist at Revlitix, covering forecasting, anomaly detection, attribution and marketing AI agents
+- **Studied:** M.Tech in Software Engineering at VIT Chennai, and a postgraduate program in data science at Great Lakes
+
+**Tools I reach for:** Python, SQL, PySpark, PyTorch, scikit-learn, LangGraph, Google ADK, Vertex AI, BigQuery, Databricks, FastAPI, Docker, Kubernetes
+
+[LinkedIn](https://www.linkedin.com/in/alaine-joseph/)
