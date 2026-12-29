@@ -18,6 +18,8 @@ Prefer detective work? **[Metric Detective](https://alaine-joseph.github.io/metr
 
 Results come from small or synthetic test sets that you can rerun. Each README also has a section on where the project fails.
 
+**Full documentation:** [sql-airlock](https://github.com/alaine-joseph/sql-airlock/blob/main/DOCUMENTATION.md), [metric-detective](https://github.com/alaine-joseph/metric-detective/blob/main/DOCUMENTATION.md), [show-your-receipts](https://github.com/alaine-joseph/show-your-receipts/blob/main/DOCUMENTATION.md)
+
 ### Background
 
 - **Now:** AI/ML at Tiger Analytics, working on text-to-SQL, RAG and data-quality agents
