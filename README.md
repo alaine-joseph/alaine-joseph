@@ -2,6 +2,12 @@
 
 I'm a data scientist and AI/ML engineer. I work on agents, retrieval and forecasting, and I care most about what happens when the model is wrong.
 
+### Steal something from me
+
+**[The SQL Heist](https://alaine-joseph.github.io/sql-airlock/)**: a secret code, six guards and a SQL prompt, all in your browser. Five guards can be beaten. The sixth is my own project, and I'd like to hear from you if you get past it.
+
+Prefer detective work? **[Metric Detective](https://alaine-joseph.github.io/metric-detective/)** gives you ten cases to solve against an algorithm.
+
 ### Pick a problem
 
 | You have this problem | I built this | Result |
